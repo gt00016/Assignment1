@@ -1,7 +1,11 @@
-﻿namespace Assignment1
+﻿using System.Reflection.Metadata;
+
+namespace Assignment1
 {
     partial class Form1
     {
+        
+        
         /// <summary>
         ///  Required designer variable.
         /// </summary>
@@ -35,6 +39,8 @@
             lblHoursWorked = new Label();
             txtHoursWorked = new TextBox();
             btnSummarize = new Button();
+            btnClear = new Button();
+            label1 = new Label();
             SuspendLayout();
             // 
             // lblFirstName
@@ -96,11 +102,31 @@
             btnSummarize.Text = "&Summarize";
             btnSummarize.UseVisualStyleBackColor = true;
             // 
+            // btnClear
+            // 
+            btnClear.Location = new Point(263, 143);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(104, 34);
+            btnClear.TabIndex = 7;
+            btnClear.Text = "&Clear";
+            btnClear.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(316, 209);
+            label1.Name = "label1";
+            label1.Size = new Size(0, 25);
+            label1.TabIndex = 8;
+            label1.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1155, 450);
+            Controls.Add(label1);
+            Controls.Add(btnClear);
             Controls.Add(btnSummarize);
             Controls.Add(txtHoursWorked);
             Controls.Add(lblHoursWorked);
@@ -123,5 +149,7 @@
         private Label lblHoursWorked;
         private TextBox txtHoursWorked;
         private Button btnSummarize;
+        private Button btnClear;
+        private Label label1;
     }
 }
