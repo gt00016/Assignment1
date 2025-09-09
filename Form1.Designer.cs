@@ -4,7 +4,7 @@ namespace Assignment1
 {
     partial class Form1
     {
-        
+           
         
         /// <summary>
         ///  Required designer variable.
@@ -40,7 +40,6 @@ namespace Assignment1
             txtHoursWorked = new TextBox();
             btnSummarize = new Button();
             btnClear = new Button();
-            label1 = new Label();
             SuspendLayout();
             // 
             // lblFirstName
@@ -59,6 +58,7 @@ namespace Assignment1
             txtFirstName.Name = "txtFirstName";
             txtFirstName.Size = new Size(174, 31);
             txtFirstName.TabIndex = 1;
+            txtFirstName.TextChanged += txtFirstName_TextChanged;
             // 
             // lblLastName
             // 
@@ -76,6 +76,7 @@ namespace Assignment1
             txtLastName.Name = "txtLastName";
             txtLastName.Size = new Size(187, 31);
             txtLastName.TabIndex = 3;
+            txtLastName.TextChanged += txtLastName_TextChanged;
             // 
             // lblHoursWorked
             // 
@@ -101,6 +102,7 @@ namespace Assignment1
             btnSummarize.TabIndex = 6;
             btnSummarize.Text = "&Summarize";
             btnSummarize.UseVisualStyleBackColor = true;
+            btnSummarize.Click += btnSummarize_Click;
             // 
             // btnClear
             // 
@@ -110,22 +112,13 @@ namespace Assignment1
             btnClear.TabIndex = 7;
             btnClear.Text = "&Clear";
             btnClear.UseVisualStyleBackColor = true;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(316, 209);
-            label1.Name = "label1";
-            label1.Size = new Size(0, 25);
-            label1.TabIndex = 8;
-            label1.TextAlign = ContentAlignment.MiddleCenter;
+            btnClear.Click += btnClear_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1155, 450);
-            Controls.Add(label1);
             Controls.Add(btnClear);
             Controls.Add(btnSummarize);
             Controls.Add(txtHoursWorked);
@@ -150,6 +143,5 @@ namespace Assignment1
         private TextBox txtHoursWorked;
         private Button btnSummarize;
         private Button btnClear;
-        private Label label1;
     }
 }
