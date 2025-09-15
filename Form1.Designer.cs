@@ -2,7 +2,7 @@
 
 namespace Assignment1
 {
-    partial class Form1
+    partial class frmWorkHours
     {
            
         
@@ -40,12 +40,13 @@ namespace Assignment1
             txtHoursWorked = new TextBox();
             btnSummarize = new Button();
             btnClear = new Button();
+            lblSumResult = new Label();
             SuspendLayout();
             // 
             // lblFirstName
             // 
             lblFirstName.AutoSize = true;
-            lblFirstName.Location = new Point(89, 34);
+            lblFirstName.Location = new Point(153, 34);
             lblFirstName.Name = "lblFirstName";
             lblFirstName.Size = new Size(97, 25);
             lblFirstName.TabIndex = 0;
@@ -54,7 +55,7 @@ namespace Assignment1
             // 
             // txtFirstName
             // 
-            txtFirstName.Location = new Point(89, 62);
+            txtFirstName.Location = new Point(153, 62);
             txtFirstName.Name = "txtFirstName";
             txtFirstName.Size = new Size(174, 31);
             txtFirstName.TabIndex = 1;
@@ -63,7 +64,7 @@ namespace Assignment1
             // lblLastName
             // 
             lblLastName.AutoSize = true;
-            lblLastName.Location = new Point(393, 33);
+            lblLastName.Location = new Point(472, 33);
             lblLastName.Name = "lblLastName";
             lblLastName.Size = new Size(95, 25);
             lblLastName.TabIndex = 2;
@@ -72,7 +73,7 @@ namespace Assignment1
             // 
             // txtLastName
             // 
-            txtLastName.Location = new Point(393, 62);
+            txtLastName.Location = new Point(472, 62);
             txtLastName.Name = "txtLastName";
             txtLastName.Size = new Size(187, 31);
             txtLastName.TabIndex = 3;
@@ -81,7 +82,7 @@ namespace Assignment1
             // lblHoursWorked
             // 
             lblHoursWorked.AutoSize = true;
-            lblHoursWorked.Location = new Point(725, 38);
+            lblHoursWorked.Location = new Point(789, 38);
             lblHoursWorked.Name = "lblHoursWorked";
             lblHoursWorked.Size = new Size(127, 25);
             lblHoursWorked.TabIndex = 4;
@@ -89,36 +90,47 @@ namespace Assignment1
             // 
             // txtHoursWorked
             // 
-            txtHoursWorked.Location = new Point(725, 62);
+            txtHoursWorked.Location = new Point(789, 62);
             txtHoursWorked.Name = "txtHoursWorked";
             txtHoursWorked.Size = new Size(186, 31);
             txtHoursWorked.TabIndex = 5;
             // 
             // btnSummarize
             // 
-            btnSummarize.Location = new Point(94, 143);
+            btnSummarize.Location = new Point(158, 143);
             btnSummarize.Name = "btnSummarize";
             btnSummarize.Size = new Size(112, 34);
-            btnSummarize.TabIndex = 6;
+            btnSummarize.TabIndex = 7;
             btnSummarize.Text = "&Summarize";
             btnSummarize.UseVisualStyleBackColor = true;
             btnSummarize.Click += btnSummarize_Click;
             // 
             // btnClear
             // 
-            btnClear.Location = new Point(263, 143);
+            btnClear.Location = new Point(327, 143);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(104, 34);
-            btnClear.TabIndex = 7;
+            btnClear.TabIndex = 6;
             btnClear.Text = "&Clear";
             btnClear.UseVisualStyleBackColor = true;
             btnClear.Click += btnClear_Click;
             // 
-            // Form1
+            // lblSumResult
+            // 
+            lblSumResult.BorderStyle = BorderStyle.FixedSingle;
+            lblSumResult.Location = new Point(158, 236);
+            lblSumResult.Name = "lblSumResult";
+            lblSumResult.Size = new Size(817, 92);
+            lblSumResult.TabIndex = 8;
+            lblSumResult.TextAlign = ContentAlignment.MiddleCenter;
+            lblSumResult.Click += lblSumResult_Click;
+            // 
+            // frmWorkHours
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1155, 450);
+            Controls.Add(lblSumResult);
             Controls.Add(btnClear);
             Controls.Add(btnSummarize);
             Controls.Add(txtHoursWorked);
@@ -127,8 +139,9 @@ namespace Assignment1
             Controls.Add(lblLastName);
             Controls.Add(txtFirstName);
             Controls.Add(lblFirstName);
-            Name = "Form1";
-            Text = "Form1";
+            FormBorderStyle = FormBorderStyle.FixedToolWindow;
+            Name = "frmWorkHours";
+            Text = "frmWorkHours";
             ResumeLayout(false);
             PerformLayout();
         }
@@ -143,5 +156,6 @@ namespace Assignment1
         private TextBox txtHoursWorked;
         private Button btnSummarize;
         private Button btnClear;
+        private Label lblSumResult;
     }
 }

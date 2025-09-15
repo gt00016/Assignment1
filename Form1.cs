@@ -2,11 +2,11 @@ using System.Reflection.Metadata;
 
 namespace Assignment1
 {
-    public partial class Form1 : Form
+    public partial class frmWorkHours : Form
     {
         private const decimal PAY_HOUR = 10.50m;
 
-        public Form1()
+        public frmWorkHours()
         {
             InitializeComponent();
         }
@@ -26,17 +26,30 @@ namespace Assignment1
             txtFirstName.Text = "";
             txtLastName.Text = "";
             txtHoursWorked.Text = "";
-
+            lblSumResult.Text = "";
 
         }
 
         private void btnSummarize_Click(object sender, EventArgs e)
         {
-            string firstName = txtFirstName.Text;
-            string lastName = txtLastName.Text;
+            try
+            {
+                string firstName = txtFirstName.Text;
+                string lastName = txtLastName.Text;
 
-            decimal hoursWorked = decimal.Parse(txtHoursWorked.Text);
-            double payTotal = (double)(hoursWorked * PAY_HOUR);
+                decimal hoursWorked = decimal.Parse(txtHoursWorked.Text);
+                decimal payTotal = (decimal)(hoursWorked * PAY_HOUR);
+
+                lblSumResult.Text = $"{firstName} {lastName} worked {hoursWorked} hours at ${PAY_HOUR} an hour for a total of ${payTotal}";
+                lblSumResult.ForeColor = Color.Black;
+            }
+
+            catch
+            {
+                lblSumResult.Text = "Please enter a valid number for hours worked.";
+                lblSumResult.ForeColor = Color.Red;
+            }
+            
         }
 
         private void txtFirstName_TextChanged(object sender, EventArgs e)
@@ -49,6 +62,9 @@ namespace Assignment1
 
         }
 
-        
+        private void lblSumResult_Click(object sender, EventArgs e)
+        {
+            
+        }
     }
 }
